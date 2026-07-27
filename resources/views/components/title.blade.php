@@ -1,0 +1,1 @@
+<h5 class="text-center mb-3 mt-3 p-2 rounded text-bg-light border">{{$slot}}</h5>
